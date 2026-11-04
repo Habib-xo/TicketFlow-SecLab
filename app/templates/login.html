@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+</head>
+<body>
+    <h1>Please log in to continue</h1>
+    <form method="post" id="loginForm">
+        <input type="text" name="username" id="username" required>
+        <input type="password" name="password" id="password" required>
+        <button type="submit">Login</button>
+    </form>
+    
+    <p id="message-box"></p>
+    
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+    
+</body>
+</html>
