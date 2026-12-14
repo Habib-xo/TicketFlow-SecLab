@@ -1,5 +1,5 @@
 from flask import Flask,render_template,url_for,redirect
-from flask_jwt_extended import JWTManager,jwt_required,get_jwt_identity,unset_jwt_cookies
+from flask_jwt_extended import JWTManager,unset_jwt_cookies
 from config import Config
 
 app = Flask(__name__)

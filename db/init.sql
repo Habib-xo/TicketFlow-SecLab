@@ -39,9 +39,10 @@ CREATE TABLE IF NOT EXISTS system_settings (
 );
 
 -- Passwords:
--- 'admin123' -> d033e22ae348aeb5660fc2140aec35850c4da997
--- 'user123'  -> 5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8 (password)
--- 'habib2026'-> 9d4e1e23bd5b727046a9e3b4b7db57bd8d6ee684
+-- "Default test credentials for lab environment — not for production use"
+-- 'admin' -> d033e22ae348aeb5660fc2140aec35850c4da997
+-- 'password'  -> 5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8 
+-- 'pass'-> 9d4e1e23bd5b727046a9e3b4b7db57bd8d6ee684
 INSERT INTO users (ID, USERNAME, PASSWORD_HASH, ROLE) VALUES
 (1, 'admin', 'd033e22ae348aeb5660fc2140aec35850c4da997', 'admin'),
 (2, 'habib', '9d4e1e23bd5b727046a9e3b4b7db57bd8d6ee684', 'user'),
